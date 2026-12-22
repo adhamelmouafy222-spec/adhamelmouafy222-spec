@@ -1,22 +1,6 @@
-<div align="center">
-
-<img src="./profile.png" width="150" style="border-radius: 50%; border: 3px solid #00ff41; box-shadow: 0 0 25px #00ff41;" alt="DOMZ"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&height=70&lines=DOMZ;IT+Student+%40+Borg+El+Arab;Full-Stack+%26+Backend+Developer;C+%2F+C%2B%2B+%2F+Python+%2F+Node.js" alt="Typing SVG"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Alexandria,_Egypt-000000?style=for-the-badge&labelColor=000000&color=00FF41"/>
-<img src="https://img.shields.io/badge/🎓_IT_Student-000000?style=for-the-badge&labelColor=000000&color=00FF41"/>
-<img src="https://img.shields.io/badge/💻_Web_Development-000000?style=for-the-badge&labelColor=000000&color=00FF41"/>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px" style="filter: hue-rotate(90deg);"/>
+<p align="center">
+  <img src="./banner.svg" alt="Adham Youssef" width="100%">
+</p>
 
 ## 🟢 About Me
 
